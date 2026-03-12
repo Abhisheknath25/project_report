@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Management System (Python)
 
 ## 📌 Project Overview
@@ -148,3 +149,13 @@ Aspiring AI/ML Engineer & Full Stack Developer
 ## 📜 License
 
 This project is open-source and available for learning purposes.
+=======
+# project_report
+
+## project title
+
+## project objective
+
+## dataset
+### list of software
+>>>>>>> 01f483c90b150df1f8708311dacd39f2f6a96432
